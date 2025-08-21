@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+pyyaml
+matplotlib
+scikit-learn
+better-profanity
+transformers
+torch
+plotly
